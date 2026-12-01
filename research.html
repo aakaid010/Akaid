@@ -186,9 +186,9 @@
         </div>
         <p class="entry__sub">Department of Mechanical Engineering, CUET &middot; Supervisor: Dr. M. S. Rabbi &middot; paper accepted at ICMIME 2026</p>
         <ul>
-          <li>Compiled 341 observations from 96 publications linking acid concentration, temperature, time, and feedstock to cellulose nanocrystal (CNC) crystallinity and length, and compared seven regressors with paper-grouped splits and cross-validation.</li>
-          <li>Random-split R&sup2; of 0.71 (crystallinity) and 0.86 (length) fell to negative (best &minus;0.30) and near zero (best 0.05) under paper-grouped evaluation, reported as protocol sensitivity.</li>
-          <li>SHAP and impurity rankings agreed (Spearman 0.975 and 0.976). 90% conformal intervals reached 100% and 95.8% coverage but were wide.</li>
+          <li>Compiled 341 rows from published studies and curated them to 314 observations from 93 studies, linking acid concentration, temperature, time, and feedstock to cellulose nanocrystal (CNC) crystallinity and length. Compared eight models under random-split, ungrouped, and paper-grouped cross-validation.</li>
+          <li>Random-split R&sup2; of 0.71 (crystallinity) and 0.86 (length) fell below zero under paper-grouped cross-validation, where no model outperformed a mean predictor.</li>
+          <li>SHAP and impurity rankings agreed (Spearman 0.93 and 0.98). 90% conformal intervals calibrated across studies under-covered for crystallinity (mean 0.72) and were wider than the data range for length.</li>
         </ul>
       </div>
 
