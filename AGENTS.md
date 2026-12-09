@@ -84,8 +84,7 @@ Do not invent credentials. Current, verified values:
 
 - B.Sc. Mechanical Engineering, CUET, Feb 2022 &ndash; Jul 2026, CGPA 3.55/4.00,
   final four-semester average 3.80/4.00
-- Thesis: Predictive Modeling of Nanocellulose Characteristics from Acid
-  Hydrolysis Process Parameters Using Machine Learning
+- Thesis: Predicting Nanocellulose Properties from Acid Hydrolysis Conditions Using Machine Learning Techniques
 - Accepted: nanocellulose thesis paper, "Predicting Nanocellulose Properties from Acid Hydrolysis Conditions Using Machine Learning Techniques" (ICMIME 2026, RUET; 314 observations from 93 studies, all models negative R² under paper-grouped CV); turbofan RUL paper (ICMIEE 2026, KUET). Under review: tool wear journal manuscript, "Calibration Sources for Tool-Wear Prediction Intervals Under Tool and Machine Shift in Milling" (The International Journal of Advanced Manufacturing Technology, submitted Nov 2026, in peer review since 27 Nov 2026). Paper PDFs are self-hosted in `assets/papers/` (the turbofan PDF has the phone number removed; the tool-wear PDF carries a preprint notice); the CV PDF is on Google Drive. All are linked from the pages
 - Research Team Member, ELITE Research Lab, from Sep 2026 (protocol stage, experiments not yet run)
 - IELTS Academic overall 7.5 (Listening 8.5, Reading 7.5, Writing 6.5, Speaking 7.0)
